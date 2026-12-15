@@ -164,8 +164,7 @@ static struct pair find_run(void *priv,
 
         struct list_head *prev = head, *curr = head->next;
 
-        // Compare and find the space to insert the node by "galloping"
-        // searching.
+        // Compare and find the space to insert the node
         while (curr && prev) {
             if (cmp(priv, in_node, curr) > 0) {
                 if (curr->next) {

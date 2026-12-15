@@ -1,0 +1,5 @@
+*.o
+*.cmd
+*.swp
+Module.symvers*
+modules.order*
