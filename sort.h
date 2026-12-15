@@ -39,5 +39,6 @@ void timsort_l_gallop(void *priv, struct list_head *head, list_cmp_func_t cmp);
 void timsort_b_gallop(void *priv, struct list_head *head, list_cmp_func_t cmp);
 void shiverssort(void *priv, struct list_head *head, list_cmp_func_t cmp);
 void shiverssort_merge(void *priv, struct list_head *head, list_cmp_func_t cmp);
+void alpha_merge(void *priv, struct list_head *head, list_cmp_func_t cmp);
 
 #endif

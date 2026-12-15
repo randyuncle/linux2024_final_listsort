@@ -212,6 +212,7 @@ test_t tests[] = {
     {.name = "timsort_b_gallop", .impl = timsort_b_gallop},
     {.name = "adaptive_shiverssort", .impl = shiverssort},
     {.name = "adaptive_shiverssort_merge", .impl = shiverssort_merge},
+    {.name = "alpha_merge", .impl = alpha_merge},
     {NULL, NULL},
 };
 test_t test;

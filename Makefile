@@ -12,6 +12,7 @@ sort_test-objs := \
 	timsort_l_gallop.o \
 	shiverssort.o \
 	shiverssort_merge.o \
+	alpha_merge.o
 
 KDIR := /lib/modules/$(shell uname -r)/build
 PWD := $(shell pwd)

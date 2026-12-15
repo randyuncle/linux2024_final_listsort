@@ -22,6 +22,7 @@
 #define TIMBGALLOP "tbg_data"
 #define ADAPSHIVER "ads_data"
 #define ADSMERGE "adsm_data"
+#define ALPMERGE "alp_data"
 
 unsigned long long int duration[LOOP];
 unsigned long long int count[LOOP];
@@ -40,6 +41,7 @@ directory dirs[] = {
     {.name = TIMBGALLOP}, 
     {.name = ADAPSHIVER}, 
     {.name = ADSMERGE},
+    {.name = ALPMERGE},
     {.name = NULL}
 };
 
