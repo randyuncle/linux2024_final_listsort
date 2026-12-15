@@ -1,4 +1,4 @@
-#include "list.h"
+#include <linux/list.h>
 
 /**
  * A function to join the split list with the guarantee of the `next` pointer

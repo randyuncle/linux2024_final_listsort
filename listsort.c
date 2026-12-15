@@ -4,9 +4,9 @@
 #include <linux/compiler.h>
 #include <linux/export.h>
 #include <linux/string.h>
+#include <linux/list.h>
 
 #include "sort.h"
-#include "list.h"
 
 /*
  * Returns a list organized in an intermediate format suited
